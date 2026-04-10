@@ -1,0 +1,66 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  color: #3e2d25;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: #fffdf9; }
+
+.login-shell, .app-shell { min-height: 100vh; }
+.login-shell { display:flex; align-items:center; justify-content:center; background: linear-gradient(160deg,#fff5e9,#ffffff); }
+.card { background:#fff; border:1px solid #ffe4c7; border-radius:14px; padding:24px; width:340px; box-shadow:0 15px 50px #f2d9b53d; }
+
+header {
+  height: 96px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding: 0 20px;
+  border-bottom: 1px solid #ffeed9;
+  background: #fff;
+}
+nav button, .card button, .goto button, .row button, .composer button {
+  border:1px solid #ffd3a3;
+  background:#fff8f0;
+  border-radius:10px;
+  padding:8px 12px;
+  cursor:pointer;
+}
+nav .active { background:#ffe9ce; }
+.stats { display:flex; gap:12px; font-size:13px; }
+
+.board {
+  position: relative;
+  overflow:hidden;
+  height: calc(100vh - 96px);
+  background: radial-gradient(circle at center, #fff, #fff6ea);
+}
+.goto { position:absolute; top:16px; left:16px; z-index:2; display:flex; gap:8px; background:#ffffffd1; padding:8px; border-radius:10px; }
+.goto input, input, textarea { border:1px solid #ffd9b2; border-radius:8px; padding:8px; }
+.grid-layer { position:absolute; inset:0; transform-origin:center center; }
+.tile {
+  position:absolute;
+  border:1px solid #ffd8ae;
+  background:#fffdf9;
+  border-radius:12px;
+  padding:8px;
+  text-align:left;
+}
+.tile.filled { background:#fff3e4; }
+.tile p { margin:6px 0; font-size:12px; }
+.overlay {
+  position:fixed; inset:0; display:flex; align-items:center; justify-content:center;
+  background:#0000004b;
+}
+.modal {
+  width: min(92vw, 620px);
+  max-height: 90vh;
+  overflow:auto;
+  background:#fff;
+  border-radius:14px;
+  padding:16px;
+}
+.row { display:flex; gap:8px; margin:8px 0; }
+.post-view img, .post-view video { max-width:100%; border-radius:8px; margin:8px 0; }
+.composer { display:flex; flex-direction:column; gap:10px; }
+ul { padding-left: 20px; }
